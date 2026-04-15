@@ -1,36 +1,17 @@
-# Flutter Animations Assignment
+# flutter_animations_assignment
 
-This project demonstrates both **explicit** and **implicit** animations in Flutter on a **single page**.
+A new Flutter project.
 
-## Submitted By
+## Getting Started
 
-**Group Members:**
-- [Amna Siddiqui]
-- [Sani e Zehra]
-- [Muffadal Bhaijiwala]
-- [Hashir Masood Umer]
+This project is a starting point for a Flutter application.
 
-## Features
-This app contains two separate widgets on one page:
+A few resources to get you started if this is your first Flutter project:
 
-### 1. Explicit Animation
-- Uses `AnimationController`
-- Displays a **fade-in Flutter logo**
-- Includes a button to replay the animation
+- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
+- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
+- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
 
-### 2. Implicit Animation
-- Uses `AnimatedContainer`
-- Animates size, color, and border radius
-- Includes a button to trigger the animation
-
-## Files
-- `lib/main.dart` → Complete Flutter app code
-- `README.md` → Project overview and group info
-
-## How to Run
-1. Clone the repository
-2. Open it in VS Code or Android Studio
-3. Run:
-   ```bash
-   flutter pub get
-   flutter run
+For help getting started with Flutter development, view the
+[online documentation](https://docs.flutter.dev/), which offers tutorials,
+samples, guidance on mobile development, and a full API reference.
